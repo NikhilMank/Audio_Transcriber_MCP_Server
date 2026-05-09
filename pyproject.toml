@@ -9,4 +9,6 @@ dependencies = [
     "faster-whisper>=1.2.1",
     "fastmcp>=3.2.4",
     "nvidia-cublas-cu12>=12.9.2.10",
+    "pyannote-audio>=4.0.4",
+    "torch>=2.11.0",
 ]
