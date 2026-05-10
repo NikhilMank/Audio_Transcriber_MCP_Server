@@ -46,7 +46,7 @@ def get_diarization_pipeline() -> Pipeline:
 
         _diarization_pipeline = Pipeline.from_pretrained(
             model_path,
-            use_auth_token=None if is_local else hf_token
+            token=None if is_local else hf_token
         )
         if DEFAULT_DEVICE in ("cuda", "mps"):
             import torch
